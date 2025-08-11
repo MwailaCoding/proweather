@@ -1,29 +1,96 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Weather Dashboard</title>
-  <style>
-    body { 
-      margin: 0;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-      background: #f5f5f5;
-    }
-    iframe {
-      border: none;
-      box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: #000001;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        
+        header {
+            background: #ffffff;
+            padding: 20px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        
+        h1 {
+            color: #333;
+            font-size: 1.8rem;
+        }
+        
+        .container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .figma-embed {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .figma-embed iframe {
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            min-height: 450px;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #ffffff;
+            color: #666;
+            font-size: 0.9rem;
+            box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.4rem;
+            }
+            
+            .figma-embed iframe {
+                min-height: 300px;
+            }
+        }
+    </style>
 </head>
 <body>
-  <iframe 
-    style="border: 1px solid rgba(0, 0, 0, 0.1);" 
-    width="800" 
-    height="450" 
-    src="https://embed.figma.com/design/XhwgPByMauWdwGIeiVgZ76/Weather-Dashboard--Community-?node-id=0-1&embed-host=share" 
-    allowfullscreen>
-  </iframe>
+    <header>
+        <h1>Weather Dashboard</h1>
+    </header>
+    
+    <div class="container">
+        <div class="figma-embed">
+            <iframe 
+                width="800" 
+                height="450" 
+                src="https://embed.figma.com/design/XhwgPByMauWdwGIeiVgZ76/Weather-Dashboard--Community-?node-id=0-1&embed-host=share" 
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+    
+    <footer>
+        <p>© 2023 Weather Dashboard | Designed in Figma</p>
+    </footer>
 </body>
 </html>
